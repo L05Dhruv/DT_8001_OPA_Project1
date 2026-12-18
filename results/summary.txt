@@ -1,0 +1,14 @@
+Diffusion, 40k steps        score  0.297±0.048  0.459±0.085  0.669±0.047  0.836±0.035  0.939±0.021
+Diffusion, 40k steps        frac80 0.133±0.028  0.298±0.085  0.595±0.065  0.798±0.033  0.938±0.025
+
+Paired score differences: mean [95% t-interval], seeds improving/5
+Diffusion, 40k steps: 10->25: +0.163 [+0.003, +0.322] 3/3
+Diffusion, 40k steps: 25->50: +0.209 [+0.111, +0.307] 3/3
+Diffusion, 40k steps: 50->100: +0.168 [+0.070, +0.266] 3/3
+Diffusion, 40k steps: 100->200: +0.102 [-0.023, +0.228] 3/3
+
+success95 max over runs 0.490
+Diffusion, 40k steps success95 [0.047, 0.127, 0.25, 0.403, 0.45]
+train hours total 3.48; eval hours 0.08; params [1163552]
+steps
+40000    811.140187

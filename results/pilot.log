@@ -1,0 +1,16 @@
+diffusion_n25_s99_k10000.json score=0.532 frac80=0.400 train=260s eval=13s
+diffusion_n200_s99_k10000.json score=0.658 frac80=0.290 train=262s eval=14s
+diffusion_n200_s99_k20000.json score=0.892 frac80=0.850 train=509s eval=11s
+diffusion_n25_s99_k20000.json score=0.453 frac80=0.330 train=510s eval=10s
+bc_n25_s99_k10000.json score=0.345 frac80=0.250 train=244s eval=8s
+bc_n25_s99_k20000.json score=0.363 frac80=0.260 train=447s eval=9s
+bc_n200_s99_k10000.json score=0.724 frac80=0.650 train=205s eval=8s
+diffusion_n200_s99_k40000.json score=0.929 frac80=0.930 train=914s eval=9s
+diffusion_n25_s99_k40000.json score=0.456 frac80=0.320 train=915s eval=9s
+bc_n200_s99_k20000.json score=0.685 frac80=0.620 train=381s eval=7s
+bc_n25_s99_k40000.json score=0.375 frac80=0.270 train=760s eval=7s
+bc_n200_s99_k40000.json score=0.733 frac80=0.680 train=719s eval=7s
+diffusion_n25_s99_k80000.json score=0.391 frac80=0.300 train=1594s eval=7s
+diffusion_n200_s99_k80000.json score=0.969 frac80=0.960 train=1596s eval=6s
+bc_n25_s99_k80000.json score=0.390 frac80=0.280 train=1340s eval=6s
+bc_n200_s99_k80000.json score=0.717 frac80=0.660 train=1198s eval=7s

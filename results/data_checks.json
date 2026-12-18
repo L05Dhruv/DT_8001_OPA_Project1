@@ -1,0 +1,31 @@
+{
+ "replay_score": 0.9465315419186614,
+ "n_episodes": 206,
+ "n_frames": 25650,
+ "length_min_median_max": [
+  49,
+  122,
+  246
+ ],
+ "keypoint_fit_max_residual_px": 7.202928287597388e-05,
+ "recorded_best_coverage_mean": 0.8476849350246408,
+ "replay_best_coverage_mean": 0.8994914818552461,
+ "replay_frac_over_095": 0.03398058252427184,
+ "replay_frac_over_080": 1.0,
+ "recorded_frac_over_090": 0.009708737864077669,
+ "start_min": [
+  50.0,
+  55.0,
+  65.7453737062674,
+  116.07593325735994,
+  -3.13599689973588
+ ],
+ "start_max": [
+  449.0,
+  449.0,
+  439.91531321673773,
+  485.66410487311055,
+  3.131744595232875
+ ],
+ "sim_steps_per_s": 3560.687502211283
+}

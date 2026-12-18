@@ -1,0 +1,16 @@
+diffusion 25 10000
+diffusion 25 20000
+diffusion 25 40000
+diffusion 25 80000
+diffusion 200 10000
+diffusion 200 20000
+diffusion 200 40000
+diffusion 200 80000
+bc 25 10000
+bc 25 20000
+bc 25 40000
+bc 25 80000
+bc 200 10000
+bc 200 20000
+bc 200 40000
+bc 200 80000
